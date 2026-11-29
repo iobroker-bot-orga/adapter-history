@@ -1,5 +1,49 @@
 # Adapter publishing report
 
+## 2026-11-28
+#### updates at latest repository 
+admin new release 8.3.18  
+anker-solix new release 0.10.115  
+assistant new release 1.15.2  
+aura new release 1.10.0  
+bee new release 0.10.0  
+blink new release 0.0.43  
+bosch-buderus-wp new release 0.2.2  
+cloud new release 7.0.0  
+device-watcher new release 2.15.19  
+easee new release 4.1.2  
+hausbus_de new release 1.7.3  
+influxdb new release 5.5.2  
+javascript new release 10.6.1  
+jellyfin new release 0.2.0  
+luxtronik2-controller new release 1.3.4  
+mcp new release 1.9.2  
+mg-saic new release 0.3.0  
+modbus new release 9.5.1  
+ring new release 7.2.0  
+sainlogic new release 1.5.0  
+sayit new release 5.10.0  
+skoda-public-api new release 0.1.13  
+smartvis new release 0.19.0  
+sql new release 4.8.1  
+synology new release 4.2.1  
+tedee new release 1.0.4  
+vis-2 new release 2.20.13  
+vis-2-widgets-ugso-special new release 0.1.38  
+waipu new release 0.1.38  
+wattcycle new release 2.2.0  
+webuntis2 new release 0.4.1  
+#### updates at stable repository 
+dl-manager updated to 0.5.0  
+faikout updated to 0.2.0  
+hueemu updated to 2.0.0  
+life360ng updated to 1.12.1  
+public-holidays updated to 0.20.0  
+skoda-public-api updated to 0.1.12  
+sungrow-local updated to 0.5.1  
+tedee updated to 1.0.3  
+vis-2-widgets-eusec updated to 1.0.0  
+zwavews updated to 1.2.0  
 ## 2026-11-27
 #### updates at latest repository 
 admin new release 8.3.17  
