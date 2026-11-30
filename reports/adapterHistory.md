@@ -1,5 +1,37 @@
 # Adapter publishing report
 
+## 2026-11-29
+#### updates at latest repository 
+admin new release 8.3.22  
+alpha-ess new release 4.2.0  
+assistant new release 1.16.1  
+backitup new release 5.0.3  
+bee new release 0.11.0  
+blink new release 0.0.45  
+bosch-buderus-wp new release 0.3.1  
+easee new release 4.2.0  
+goodwe-sems new release 1.0.13  
+jellyfin new release 0.3.0  
+jetframe new release 2.0.1  
+knx new release 2.0.50  
+millheater new release 0.2.4  
+schulportal-hessen new release 0.2.1  
+smartcontrol new release 2.1.0  
+smartvis new release 0.20.0  
+solinteg new release 0.1.11  
+sungrow-local new release 0.7.0  
+vacuula new release 0.0.2  
+vis-2-widgets-ugso-special new release 0.1.40  
+xterm new release 4.1.1  
+zigbee2mqtt new release 3.2.12  
+#### updates at stable repository 
+devices updated to 4.4.0  
+go-e-charger updated to 1.11.0  
+jellyfin updated to 0.1.7  
+open-meteo-weather updated to 3.4.0  
+proxmox updated to 3.0.0  
+sainlogic updated to 1.3.0  
+sungrow-local updated to 0.6.0  
 ## 2026-11-28
 #### updates at latest repository 
 admin new release 8.3.18  
