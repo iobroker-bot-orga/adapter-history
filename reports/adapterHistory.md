@@ -1,5 +1,53 @@
 # Adapter publishing report
 
+## 2026-12-01
+#### updates at latest repository 
+admin new release 8.3.23  
+alpha-ess new release 4.2.1  
+aura new release 1.11.0  
+autodoc new release 0.10.0  
+awtrix-light new release 4.1.0  
+docker-manager new release 1.0.7  
+dwd new release 3.1.1  
+faikout-ac new release 0.1.992  
+freeair new release 1.1.4  
+go-e-wallbox new release 0.1.5  
+hannah new release 1.10.1  
+hass new release 2.3.1  
+idm-modbus new release 0.2.3  
+javascript new release 10.6.2  
+jellyfin new release 0.3.1  
+jetframe new release 2.0.3  
+laundrylens new release 0.7.3  
+lcn new release 4.0.2  
+luxtronik2-controller new release 1.4.1  
+mg-saic new release 0.4.0  
+mqtt-client new release 4.1.2  
+nspanel-lovelace-ui new release 2.7.1  
+nubert-sub new release 0.4.7  
+omoda new release 0.6.0  
+openmediavault new release 1.6.1  
+owfs new release 0.7.4  
+philips-air-cloud new release 2.5.6  
+pimatic new release 1.0.3  
+sainlogic new release 1.6.0  
+sma-echarger new release 0.5.2  
+socketio new release 9.1.0  
+tahoma new release 0.13.0  
+tibberlink new release 7.4.3  
+unifi-network new release 1.6.4  
+vacuula new release 0.1.0  
+vis-2-widgets-inventwo new release 3.1.0  
+vis-mapwidgets new release 1.0.0  
+weatherflow-tempest-api new release 1.2.1  
+web new release 9.8.0  
+webradio new release 0.0.6  
+ws new release 5.1.5  
+#### updates at stable repository 
+fenecon updated to 1.0.1  
+sky-remote updated to 1.0.7  
+tahoma updated to 0.12.0  
+teslafi updated to 3.1.1  
 ## 2026-11-29
 #### updates at latest repository 
 admin new release 8.3.22  
