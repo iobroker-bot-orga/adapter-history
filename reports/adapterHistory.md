@@ -1,5 +1,49 @@
 # Adapter publishing report
 
+## 2026-12-02
+#### updates at latest repository 
+admin new release 8.3.24  
+asuswrt new release 1.0.9  
+aura new release 1.12.1  
+awekas-connector new release 0.2.2  
+awtrix-ng new release 0.7.0  
+birthdays new release 6.1.1  
+bosch-buderus-wp new release 0.3.2  
+coffeelink new release 0.2.8  
+iot new release 7.1.10  
+jetframe new release 2.0.4  
+lametric new release 6.1.0  
+life360ng new release 1.13.0  
+luxtronik2-controller new release 1.6.0  
+mcp new release 1.9.4  
+mg-saic new release 0.5.0  
+netatmo new release 4.1.0  
+octoprint new release 7.1.0  
+owfs new release 1.0.0  
+philips-air new release 2.4.2  
+statechart new release 0.7.3  
+text2command new release 5.0.3  
+toshiba-ac new release 0.2.3  
+vis-2 new release 2.20.15  
+vis-2-widgets-jaeger-design new release 1.5.10  
+vis-canvas-gauges new release 1.1.0  
+vis-colorpicker new release 2.2.0  
+vis-fancyswitch new release 1.2.0  
+vis-hqwidgets new release 1.7.0  
+vis-jqui-mfd new release 1.2.0  
+vis-metro new release 1.3.0  
+vis-screensaver new release 0.1.37  
+vis-timeandweather new release 1.3.1  
+vis2-materialdesign new release 2.0.0  
+web new release 9.8.1  
+webuntis2 new release 0.4.2  
+winctrl new release 0.0.5  
+zeekr new release 0.1.84  
+#### updates at stable repository 
+hyperion-connector updated to 0.3.0  
+nspanel-lovelace-ui updated to 2.6.0  
+opendtu updated to 4.1.1  
+zendure-solarflow updated to 6.4.2  
 ## 2026-12-01
 #### updates at latest repository 
 admin new release 8.3.23  
