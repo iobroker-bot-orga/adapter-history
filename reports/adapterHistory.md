@@ -1,5 +1,42 @@
 # Adapter publishing report
 
+## 2026-12-03
+#### updates at latest repository 
+admin new release 8.3.25  
+agent-dvr new release 0.11.0  
+assistant new release 1.16.3  
+aura new release 1.14.1  
+faikout new release 1.2.7  
+home3d new release 0.10.0  
+iot new release 7.1.11  
+luxtronik2-controller new release 2.0.1  
+mcp new release 1.9.5  
+miele-local new release 0.7.0  
+netatmo new release 4.4.1  
+openmeteo-notify new release 0.7.0  
+pi-agent new release 0.13.0  
+smartvis new release 0.20.1  
+socketio new release 9.2.0  
+sungrow-local new release 0.7.1  
+tibberlink new release 7.4.4  
+ultimate-updater new release 0.2.3  
+vis-2-widgets-collection new release 3.4.0  
+vis-2-widgets-inventwo new release 3.2.0  
+web new release 10.0.0  
+zendure-solarflow new release 6.5.0  
+#### updates at stable repository 
+airplay-receiver updated to 0.1.6  
+dwd updated to 3.1.1  
+e-invoices updated to 1.4.0  
+gotify updated to 0.6.1  
+hausbus_de updated to 1.7.3  
+netatmo updated to 3.2.0  
+roborock updated to 0.8.0  
+satellite-display updated to 0.3.2  
+time-tracker updated to 0.8.2  
+vis2-materialdesign updated to 1.4.0  
+witmotion updated to 2.3.0  
+xbox updated to 1.1.2  
 ## 2026-12-02
 #### updates at latest repository 
 admin new release 8.3.24  
