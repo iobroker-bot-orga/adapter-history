@@ -1,5 +1,48 @@
 # Adapter publishing report
 
+## 2026-12-04
+#### updates at latest repository 
+admin new release 8.3.26  
+alias-workbench new release 0.15.0  
+aquaclean-bridge new release 0.1.6  
+assistant new release 1.17.0  
+aura new release 1.17.0  
+denon new release 2.0.5  
+eventlist new release 3.1.0  
+faikout new release 1.2.9  
+fritzdect new release 2.6.3  
+grohe-smarthome new release 0.8.1  
+hm-rpc new release 4.3.3  
+home-guard new release 0.6.1  
+hue new release 3.17.5  
+idm-modbus new release 0.2.4  
+javascript new release 10.7.0  
+luxtronik2-controller new release 2.1.3  
+mcp new release 1.9.6  
+miele-local new release 0.7.2  
+millheater new release 0.2.5  
+onvif new release 2.0.0  
+opensmartcity new release 0.4.4  
+pi-agent new release 0.13.1  
+sainlogic new release 1.6.1  
+samsung_tizen new release 2.2.1  
+schlueter-thermostat new release 0.10.1  
+sdui new release 0.6.30  
+shelfmate new release 0.7.0  
+shuttercontrol new release 3.0.2  
+simple-api new release 4.0.5  
+sql new release 4.8.2  
+sungrow-local new release 0.7.2  
+telegram new release 6.6.2  
+victoriametrics new release 0.8.0  
+webcal new release 1.5.1  
+#### updates at stable repository 
+cam-recorder updated to 0.8.6  
+faikout updated to 0.2.1  
+miele-local updated to 0.6.0  
+openligadb updated to 1.9.5  
+opensmartcity updated to 0.4.3  
+webui updated to 2.4.0  
 ## 2026-12-03
 #### updates at latest repository 
 admin new release 8.3.25  
