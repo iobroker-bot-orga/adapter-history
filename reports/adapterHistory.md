@@ -1,5 +1,57 @@
 # Adapter publishing report
 
+## 2026-12-05
+#### updates at latest repository 
+acme new release 5.1.0  
+ai-server new release 0.1.2  
+assistant new release 1.18.0  
+aura new release 1.18.1  
+bmw new release 5.0.7  
+cameras new release 3.6.1  
+doorbird new release 3.2.0  
+e3oncan new release 1.5.0  
+ekey new release 1.3.0  
+emby new release 3.2.0  
+eusec new release 3.6.6  
+evcc new release 0.3.4  
+fhem new release 3.1.0  
+firetv new release 3.0.0  
+flow new release 0.2.2  
+hue new release 3.19.0  
+kodi new release 3.2.0  
+maxcube new release 1.0.5  
+maxcul new release 2.2.0  
+mcp new release 1.10.0  
+megad new release 1.4.0  
+mg-saic new release 0.6.0  
+mihome new release 2.0.3  
+mihome-vacuum new release 6.3.0  
+mikrotik new release 1.3.0  
+millheater new release 0.3.1  
+modbus new release 9.6.0  
+mysensors new release 3.1.0  
+nmea new release 3.2.0  
+nspanel-lovelace-ui new release 2.8.0  
+nubert-sub new release 0.4.8  
+opcua new release 3.1.0  
+owntracks new release 1.2.0  
+ring new release 7.3.0  
+scenes new release 5.6.0  
+sdui new release 0.6.31  
+shelfmate new release 0.7.1  
+smartcontrol new release 2.2.0  
+sonos new release 4.9.0  
+tedee new release 1.0.5  
+tibberlink new release 7.4.5  
+tr-064 new release 5.5.1  
+vis-2 new release 2.20.16  
+web new release 10.0.2  
+x-touch new release 0.9.2  
+yamaha new release 3.4.0  
+zigbee2mqtt new release 3.2.14  
+#### updates at stable repository 
+airly updated to 1.0.0  
+ocpp updated to 1.1.0  
 ## 2026-12-04
 #### updates at latest repository 
 admin new release 8.3.26  
