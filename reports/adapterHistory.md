@@ -1,5 +1,43 @@
 # Adapter publishing report
 
+## 2026-12-06
+#### updates at latest repository 
+alpha-ess new release 4.3.0  
+anycubic-cloud new release 0.3.8  
+artnet-recorder new release 0.1.6  
+aura new release 1.18.3  
+bee new release 0.12.0  
+codesys-nvl new release 0.0.7  
+devices new release 4.4.1  
+freekiosk new release 0.2.0  
+hass new release 2.4.0  
+javascript new release 10.7.1  
+kostal-piko-ba new release 7.0.9  
+luxtronik2-controller new release 2.1.5  
+miele-local new release 0.7.3  
+millheater new release 0.4.0  
+modbus new release 9.7.0  
+nspanel-lovelace-ui new release 2.9.0  
+public-transport new release 1.6.0  
+puppeteer new release 1.2.0  
+sainlogic new release 2.0.0  
+shoppingroute new release 0.6.4  
+smartcontrol new release 2.2.1  
+sql new release 4.8.3  
+tibberlink new release 7.5.0  
+vis-2 new release 2.20.17  
+vis-2-widgets-gauges new release 3.0.3  
+vivitek new release 0.1.4  
+x-touch new release 0.9.3  
+xsense new release 0.6.11  
+zigbee new release 3.6.2  
+#### updates at stable repository 
+assistant-satellite updated to 0.3.0  
+e3oncan updated to 1.3.0  
+faikout updated to 1.1.0  
+frigate updated to 3.4.0  
+lg-thinq updated to 1.2.3  
+victron-cerbo updated to 1.0.2  
 ## 2026-12-05
 #### updates at latest repository 
 acme new release 5.1.0  
