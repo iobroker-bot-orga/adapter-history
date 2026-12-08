@@ -1,5 +1,33 @@
 # Adapter publishing report
 
+## 2026-12-08
+#### updates at latest repository 
+alpha-ess new release 4.4.0  
+cctvql new release 1.0.6  
+cloudflare new release 1.2.17  
+eebus-go new release 1.5.0  
+electrolux-aeg new release 1.0.1  
+fingerprint new release 0.8.5  
+luxtronik2-controller new release 2.3.1  
+miele-cloud new release 0.1.2  
+millheater new release 0.5.0  
+navimow new release 1.2.0  
+renault new release 1.1.1  
+senec new release 2.16.7  
+staleguard new release 0.2.0  
+tesla-wallconnector3 new release 1.3.6  
+toshiba-ac new release 0.2.4  
+wled new release 0.12.0  
+#### updates at stable repository 
+ems-esp updated to 7.0.9  
+eusec updated to 3.6.5  
+faikout updated to 1.2.0  
+fingerprint updated to 0.8.4  
+go-e-charger updated to 1.12.2  
+max updated to 0.2.2  
+pvoutputorg updated to 2.0.1  
+webradio updated to 0.0.6  
+webuntis2 updated to 0.4.2  
 ## 2026-12-06
 #### updates at latest repository 
 alpha-ess new release 4.3.0  
