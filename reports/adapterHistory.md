@@ -1,5 +1,27 @@
 # Adapter publishing report
 
+## 2026-12-09
+#### updates at latest repository 
+cam-recorder new release 0.9.0  
+dune-hd-remote new release 1.3.0  
+eebus-go new release 1.5.1  
+energypriceforecast new release 0.2.0  
+fingerprint new release 0.8.6  
+luxtronik2-controller new release 2.3.4  
+max new release 0.3.0  
+pi-agent new release 0.15.0  
+satellite-display new release 0.5.0  
+shelfmate new release 0.7.5  
+victron-gx new release 0.10.3  
+vis-2-widgets-inventwo new release 3.3.0  
+webradio new release 0.0.7  
+zigbee new release 3.6.3  
+#### updates at stable repository 
+dune-hd-remote updated to 1.2.14  
+faikout updated to 1.2.2  
+miele-local updated to 0.6.1  
+sainlogic updated to 1.6.1  
+satellite-display updated to 0.4.4  
 ## 2026-12-08
 #### updates at latest repository 
 alpha-ess new release 4.4.0  
