@@ -9,19 +9,30 @@ energypriceforecast new release 0.2.0
 fingerprint new release 0.8.6  
 luxtronik2-controller new release 2.3.4  
 max new release 0.3.0  
-pi-agent new release 0.15.0  
+pi-agent new release 0.15.2  
 satellite-display new release 0.5.0  
 shelfmate new release 0.7.5  
-victron-gx new release 0.10.3  
+victron-gx new release 0.10.4  
 vis-2-widgets-inventwo new release 3.3.0  
 webradio new release 0.0.7  
 zigbee new release 3.6.3  
+airplay-receiver new release 0.1.7  
+miele-cloud new release 0.1.3  
+netatmo new release 4.5.0  
+sainlogic new release 2.1.0  
+sehybrid new release 1.1.5  
+sql new release 4.8.4  
+unifi-network new release 1.7.0  
 #### updates at stable repository 
 dune-hd-remote updated to 1.2.14  
 faikout updated to 1.2.2  
 miele-local updated to 0.6.1  
 sainlogic updated to 1.6.1  
 satellite-display updated to 0.4.4  
+androidtv updated to 0.3.0  
+nspanel-lovelace-ui updated to 2.7.1  
+sbfspot updated to 5.0.10  
+serial-gps updated to 1.1.0  
 ## 2026-12-08
 #### updates at latest repository 
 alpha-ess new release 4.4.0  
