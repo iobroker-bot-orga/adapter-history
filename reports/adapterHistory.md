@@ -1,5 +1,50 @@
 # Adapter publishing report
 
+## 2026-12-10
+#### updates at latest repository 
+admin new release 8.3.27  
+airplay-receiver new release 0.3.0  
+androidtv new release 0.4.0  
+appliance-monitor new release 0.3.9  
+assistant new release 1.19.0  
+aura new release 1.20.1  
+ble-gateway new release 0.2.1  
+cam-recorder new release 0.9.1  
+devices new release 4.4.2  
+ecovacs-deebot2 new release 0.10.121  
+eebus-go new release 1.5.2  
+emby new release 3.3.0  
+epson-esc-vp21 new release 0.4.0  
+eufy-next new release 0.9.0  
+evcc-battery-control new release 0.6.1  
+fingerprint new release 0.8.7  
+harvia-fenix new release 1.3.0  
+home3d new release 0.12.0  
+javascript new release 10.7.2  
+js-controller new release 8.0.0  
+lorawan new release 1.22.43  
+luxtronik2-controller new release 2.6.0  
+mcp new release 1.10.1  
+melcloud new release 4.0.1  
+mitsubishi-local-control new release 2.0.1  
+monsieur-cuisine new release 0.2.3  
+mqtt new release 9.4.0  
+netatmo new release 4.6.0  
+nspanel-lovelace-ui new release 2.9.1  
+openligadb new release 2.0.0  
+philips-air new release 2.5.0  
+smartcontrol new release 2.2.2  
+smartvis new release 0.20.2  
+sql new release 4.9.0  
+teltonika new release 1.4.0  
+vis-2-widgets-eusec new release 1.1.0  
+vis-2-widgets-icontwo new release 2.1.0  
+vis-2-widgets-inventwo new release 3.4.0  
+webradio new release 0.0.9  
+#### updates at stable repository 
+jellyfin updated to 0.3.1  
+reolink updated to 1.4.3  
+shelly updated to 12.1.2  
 ## 2026-12-09
 #### updates at latest repository 
 cam-recorder new release 0.9.0  
