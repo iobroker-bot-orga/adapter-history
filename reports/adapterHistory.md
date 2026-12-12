@@ -1,5 +1,45 @@
 # Adapter publishing report
 
+## 2026-12-11
+#### updates at latest repository 
+admin new release 8.3.28  
+airplay-receiver new release 0.3.1  
+aura new release 1.22.1  
+ble new release 0.15.0  
+bmw new release 5.1.0  
+devices new release 4.4.3  
+dwd new release 3.2.0  
+echarts new release 6.6.4  
+ecovacs-deebot2 new release 0.10.122  
+eebus-go new release 1.5.3  
+fairland new release 0.2.17  
+flow new release 0.3.1  
+freekiosk new release 0.3.0  
+grohe-smarthome new release 0.8.2  
+home-guard new release 0.7.0  
+home3d new release 0.14.0  
+iot new release 7.1.12  
+javascript new release 10.7.4  
+kitchenowl new release 0.0.9  
+luxtronik2-controller new release 2.6.1  
+node-red new release 7.1.2  
+openwb2 new release 1.0.0  
+scenes new release 5.6.1  
+scheduler new release 2.3.1  
+schlueter-thermostat new release 0.10.2  
+sma-echarger new release 0.5.3  
+smartcontrol new release 2.2.3  
+solectrus-influxdb new release 2.3.3  
+text2command new release 5.0.4  
+vis-2 new release 2.20.18  
+vis-2-widgets-inventwo new release 3.4.1  
+webradio new release 0.0.10  
+welcome new release 2.0.3  
+#### updates at stable repository 
+asuswrt updated to 1.0.9  
+luxtronik2-controller updated to 2.0.1  
+plex updated to 3.1.0  
+rest-api updated to 4.2.0  
 ## 2026-12-10
 #### updates at latest repository 
 admin new release 8.3.27  
