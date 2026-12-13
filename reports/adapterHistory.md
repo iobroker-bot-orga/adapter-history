@@ -1,5 +1,46 @@
 # Adapter publishing report
 
+## 2026-12-12
+#### updates at latest repository 
+aura new release 1.22.6  
+ble new release 1.0.0  
+cloud new release 7.1.1  
+devices new release 4.4.7  
+dirigera new release 0.1.2  
+discovery new release 5.7.0  
+easee new release 4.2.1  
+echarts new release 6.6.5  
+ecovacs-deebot2 new release 0.10.123  
+flow new release 0.3.2  
+hm-rega new release 6.2.0  
+idm-modbus new release 0.2.5  
+judoisoft new release 1.2.0  
+millheater new release 0.6.0  
+movieswipe new release 1.14.0  
+netatmo new release 5.0.0  
+nspanel-lovelace-ui new release 2.10.1  
+openepaperlink new release 0.6.0  
+openwb2 new release 1.0.2  
+ortsnetz-auslastung new release 0.3.8  
+pi-hole2 new release 2.0.1  
+teltonika new release 1.4.1  
+tibberlink new release 7.5.1  
+tr-064 new release 5.6.0  
+victoriametrics new release 0.9.1  
+violet new release 0.8.1  
+vis-2-widget-snapmaker-u1 new release 0.0.12  
+vis-2-widgets-inventwo new release 3.4.2  
+vis-snapmaker-u1 new release 0.0.14  
+whatsapp-cmb new release 1.2.1  
+#### updates at stable repository 
+email updated to 3.2.0  
+innoxel updated to 2.1.1  
+kitchenowl updated to 0.0.8  
+miner updated to 1.2.0  
+openweathermap updated to 2.3.0  
+tedee updated to 1.0.5  
+whatsapp-cmb updated to 1.2.0  
+wolf updated to 2.0.0  
 ## 2026-12-11
 #### updates at latest repository 
 admin new release 8.3.28  
