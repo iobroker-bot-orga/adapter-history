@@ -1,5 +1,37 @@
 # Adapter publishing report
 
+## 2026-12-13
+#### updates at latest repository 
+admin new release 8.3.29  
+alexa2 new release 3.29.0  
+appliance-monitor new release 0.3.10  
+assistant new release 1.19.2  
+aura new release 1.22.7  
+devices new release 4.4.8  
+discovery new release 5.8.0  
+ecovacs-deebot2 new release 0.10.127  
+ems-esp new release 7.0.10  
+epson-esc-vp21 new release 0.5.0  
+evcc-battery-control new release 0.7.0  
+flow new release 0.3.4  
+jellyfin new release 0.4.0  
+mcp new release 1.10.3  
+mhi-wfrac new release 2.4.0  
+mqtt new release 9.5.0  
+nmea new release 3.4.0  
+openepaperlink new release 0.6.1  
+serial-gps new release 1.1.1  
+signifylights new release 2.0.1  
+smartcontrol new release 2.2.4  
+snapmaker-u1 new release 0.0.15  
+squeezeboxrpc new release 5.0.1  
+tedee new release 1.0.6  
+telegrammenu2 new release 0.4.0  
+viessmannapi new release 2.6.2  
+vis-2 new release 2.20.19  
+vis-2-widgets-collection new release 3.5.1  
+vis-2-widgets-icontwo new release 2.3.0  
+#### updates at stable repository 
 ## 2026-12-12
 #### updates at latest repository 
 aura new release 1.22.6  
