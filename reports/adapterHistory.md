@@ -1,5 +1,62 @@
 # Adapter publishing report
 
+## 2026-12-15
+#### updates at latest repository 
+alarm new release 5.3.0  
+anycubic-cloud new release 0.4.1  
+arylic new release 0.1.4  
+assistant new release 1.20.0  
+aura new release 1.23.1  
+autodarts new release 1.2.1  
+blink new release 0.1.0  
+bluetooth-player new release 0.1.7  
+brightsky new release 1.4.0  
+chromecast new release 4.3.1  
+cloudless-homeconnect new release 1.7.3  
+evcc-battery-control new release 0.9.1  
+foxesscloud new release 0.7.0  
+go-e-charger new release 1.13.0  
+google-sharedlocations2 new release 0.5.2  
+grohe-smarthome new release 0.9.0  
+icloud new release 2.2.0  
+iot new release 7.1.13  
+life360ng new release 1.14.0  
+lovelace new release 7.6.0  
+luxtronik2-controller new release 2.7.1  
+matter new release 1.4.1  
+mihome new release 2.0.4  
+millheater new release 0.7.0  
+mqtt new release 9.5.2  
+mydlink new release 2.1.1  
+nmea new release 3.4.1  
+nspanel-lovelace-ui new release 2.11.0  
+onvif new release 2.1.0  
+openepaperlink new release 0.7.0  
+openmeteo-notify new release 0.8.0  
+openwb2 new release 1.0.3  
+ortsnetz-auslastung new release 0.4.0  
+pi-agent new release 0.15.3  
+pirate-weather new release 0.9.0  
+proxon-hesp new release 0.7.0  
+recorder new release 0.3.4  
+satellite-display new release 0.5.1  
+schlueter-thermostat new release 0.11.0  
+solectrus-influxdb new release 2.4.0  
+squeezeboxrpc new release 5.1.0  
+vis-2-widget-snapmaker-u1 new release 0.0.13  
+vis-2-widgets-collection new release 3.5.2  
+vis-snapmaker-u1 new release 0.0.15  
+whatsapp-cmb new release 1.2.2  
+wifiwhirl new release 0.1.4  
+#### updates at stable repository 
+e3oncan updated to 1.5.0  
+goodwe updated to 1.4.0  
+luxtronik2-controller updated to 2.2.1  
+pvforecast updated to 7.0.0  
+rpi2 updated to 5.0.0  
+sonoff updated to 5.4.0  
+weather-warnings updated to 1.0.0  
+yamaha updated to 3.4.0  
 ## 2026-12-13
 #### updates at latest repository 
 admin new release 8.3.29  
