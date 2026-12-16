@@ -1,5 +1,40 @@
 # Adapter publishing report
 
+## 2026-12-16
+#### updates at latest repository 
+admin new release 8.3.30  
+aura new release 1.24.0  
+blink new release 0.1.1  
+bring new release 1.9.3  
+ems-esp new release 7.1.0  
+evcc-battery-control new release 0.9.4  
+g-homa new release 1.0.0  
+js-controller new release 8.0.2  
+luxtronik2-controller new release 2.7.3  
+mihome new release 2.0.5  
+mytime new release 3.0.6  
+pushover new release 6.4.0  
+snapmaker-u1 new release 0.0.16  
+sun2000 new release 2.8.1  
+tradfri new release 4.0.0  
+vis-2-widget-snapmaker-u1 new release 0.0.16  
+vis-2-widgets-eusec new release 1.2.0  
+vis-snapmaker-u1 new release 0.0.18  
+weather-insights new release 0.0.4  
+#### updates at stable repository 
+denon updated to 2.0.5  
+docker-manager updated to 1.0.7  
+hmip updated to 4.1.0  
+luxtronik2-controller updated to 2.4.0  
+sainlogic updated to 2.1.0  
+sayit updated to 5.10.0  
+sehybrid updated to 1.1.5  
+sunseeker updated to 0.0.5  
+vis-2-widgets-icontwo updated to 2.3.0  
+vis-2-widgets-inventwo updated to 3.4.2  
+vis-mapwidgets updated to 1.0.0  
+wattcycle updated to 2.2.0  
+xterm updated to 4.1.1  
 ## 2026-12-15
 #### updates at latest repository 
 alarm new release 5.3.0  
