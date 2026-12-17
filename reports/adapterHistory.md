@@ -3,24 +3,41 @@
 ## 2026-12-16
 #### updates at latest repository 
 admin new release 8.3.30  
-aura new release 1.24.0  
+aura new release 1.25.0  
 blink new release 0.1.1  
 bring new release 1.9.3  
 ems-esp new release 7.1.0  
-evcc-battery-control new release 0.9.4  
+evcc-battery-control new release 0.10.1  
 g-homa new release 1.0.0  
 js-controller new release 8.0.2  
 luxtronik2-controller new release 2.7.3  
 mihome new release 2.0.5  
 mytime new release 3.0.6  
 pushover new release 6.4.0  
-snapmaker-u1 new release 0.0.16  
+snapmaker-u1 new release 0.0.17  
 sun2000 new release 2.8.1  
-tradfri new release 4.0.0  
-vis-2-widget-snapmaker-u1 new release 0.0.16  
+tradfri new release 4.1.1  
+vis-2-widget-snapmaker-u1 new release 0.0.17  
 vis-2-widgets-eusec new release 1.2.0  
-vis-snapmaker-u1 new release 0.0.18  
+vis-snapmaker-u1 new release 0.0.19  
 weather-insights new release 0.0.4  
+anker-solix new release 0.10.116  
+backitup new release 5.0.4  
+ble new release 1.1.0  
+denon new release 2.0.6  
+home3d new release 0.16.0  
+mcp new release 1.11.0  
+openwa new release 0.4.3  
+opnsense new release 0.3.1  
+pfsense new release 0.3.1  
+philips-hue new release 0.2.0  
+philips-tv new release 1.0.0  
+pi-agent new release 0.15.4  
+powerfox2 new release 0.0.16  
+salus new release 0.1.10  
+senec new release 2.16.8  
+sensebox new release 1.0.0  
+vis2-materialdesign new release 2.1.0  
 #### updates at stable repository 
 denon updated to 2.0.5  
 docker-manager updated to 1.0.7  
@@ -35,6 +52,8 @@ vis-2-widgets-inventwo updated to 3.4.2
 vis-mapwidgets updated to 1.0.0  
 wattcycle updated to 2.2.0  
 xterm updated to 4.1.1  
+philips-air updated to 2.5.0  
+public-transport updated to 1.6.0  
 ## 2026-12-15
 #### updates at latest repository 
 alarm new release 5.3.0  
