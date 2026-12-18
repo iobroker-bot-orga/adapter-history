@@ -1,5 +1,38 @@
 # Adapter publishing report
 
+## 2026-12-17
+#### updates at latest repository 
+admin new release 8.4.0  
+alarm new release 5.4.0  
+appliance-monitor new release 0.3.11  
+assistant new release 1.21.1  
+ble new release 1.2.0  
+ble-gateway new release 0.3.0  
+blink new release 0.1.2  
+discovery new release 5.9.0  
+evcc-battery-control new release 0.12.0  
+frigate new release 3.5.0  
+grohe-smarthome new release 0.10.0  
+home3d new release 0.18.0  
+luxtronik2-controller new release 2.9.1  
+meteoalarm new release 5.0.0  
+mihome-vacuum new release 6.4.0  
+nmea new release 3.4.2  
+openepaperlink new release 0.8.0  
+sayit new release 5.10.1  
+schlueter-thermostat new release 0.12.0  
+starline new release 2.0.0  
+vis-2-widgets-collection new release 3.6.1  
+vis-2-widgets-sigenergy new release 2.2.1  
+#### updates at stable repository 
+anker-solix updated to 0.10.115  
+anomaly-detection updated to 0.5.1  
+autism-support updated to 0.2.15  
+evcc updated to 0.3.4  
+govee-smart updated to 3.2.1  
+ipp updated to 0.4.1  
+mg-saic updated to 0.6.0  
+schulportal-hessen updated to 0.2.1  
 ## 2026-12-16
 #### updates at latest repository 
 admin new release 8.3.30  
