@@ -1,5 +1,48 @@
 # Adapter publishing report
 
+## 2026-12-18
+#### updates at latest repository 
+arylic new release 0.1.5  
+assistant new release 1.21.2  
+aura new release 1.26.0  
+ble new release 1.3.0  
+bosch-buderus-wp new release 0.3.3  
+discovery new release 5.10.0  
+e3oncan new release 1.5.1  
+espresense new release 1.0.0  
+eusec new release 3.7.0  
+evcc-battery-control new release 0.12.1  
+faikout-ac new release 0.1.994  
+frigate new release 3.6.0  
+grohe-smarthome new release 0.10.1  
+iot new release 7.2.1  
+laundrylens new release 0.7.5  
+luxtronik2-controller new release 2.9.3  
+miele-local new release 0.7.4  
+mqtt new release 9.6.0  
+node-red new release 7.1.3  
+opnsense new release 0.3.2  
+pfsense new release 0.4.0  
+pvnode new release 0.2.6  
+renault new release 1.2.0  
+schlueter-thermostat new release 0.12.1  
+shelly new release 12.2.0  
+simple-proxy-manager new release 1.1.0  
+solectrus-influxdb new release 2.5.0  
+staleguard new release 0.3.0  
+victron-cerbo new release 1.0.3  
+vis-2-widgets-collection new release 3.6.2  
+#### updates at stable repository 
+jetframe updated to 2.0.4  
+js-controller updated to 8.0.2  
+senec updated to 2.16.8  
+sungrow-local updated to 0.7.2  
+vis-canvas-gauges updated to 1.1.0  
+vis-colorpicker updated to 2.2.0  
+vis-fancyswitch updated to 1.2.0  
+vis-timeandweather updated to 1.3.1  
+vofo-speedtest updated to 3.1.0  
+volvo updated to 4.0.1  
 ## 2026-12-17
 #### updates at latest repository 
 admin new release 8.4.0  
