@@ -1,5 +1,40 @@
 # Adapter publishing report
 
+## 2026-12-19
+#### updates at latest repository 
+admin new release 8.4.2  
+anker-solix new release 0.10.117  
+aura new release 1.26.3  
+blink new release 0.2.1  
+frigate new release 3.7.0  
+goodwe new release 1.5.0  
+google-spreadsheet new release 1.2.0  
+gotify new release 0.7.0  
+home3d new release 0.19.0  
+hue new release 3.19.1  
+ical new release 1.22.0  
+influxdb new release 5.6.0  
+mhi-wfrac new release 2.4.1  
+miele-local new release 0.7.5  
+netatmo new release 5.0.1  
+openepaperlink new release 0.9.0  
+senec new release 2.16.9  
+shelly new release 12.2.1  
+snapmaker-u1 new release 0.0.18  
+sonoff new release 5.5.0  
+sonos new release 4.9.1  
+tibberlink new release 7.5.2  
+tr-064 new release 5.7.0  
+vis-2-widget-snapmaker-u1 new release 0.0.18  
+vis-2-widgets-jaeger-design new release 1.5.11  
+vis-colorpicker new release 2.2.1  
+vis-snapmaker-u1 new release 0.0.20  
+waipu new release 0.1.39  
+winctrl new release 0.0.7  
+#### updates at stable repository 
+admin updated to 8.3.27  
+faikout updated to 1.2.9  
+ping updated to 3.5.0  
 ## 2026-12-18
 #### updates at latest repository 
 arylic new release 0.1.5  
