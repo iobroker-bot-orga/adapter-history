@@ -1,5 +1,48 @@
 # Adapter publishing report
 
+## 2026-12-20
+#### updates at latest repository 
+alarm new release 5.5.0  
+amazon-kids new release 0.1.4  
+anycubic-cloud new release 0.4.2  
+assistant new release 1.21.4  
+blink new release 0.2.2  
+cec2 new release 0.2.0  
+dirigera new release 0.1.3  
+echarts new release 6.6.6  
+enigma2 new release 2.5.0  
+eventlist new release 3.2.0  
+fb-guard new release 0.1.4  
+laundrylens new release 0.8.0  
+luxtronik2-controller new release 2.9.4  
+maro new release 0.5.0  
+modbus new release 9.8.0  
+movieswipe new release 1.14.1  
+nintendo-switch-parental new release 0.1.8  
+opcua new release 3.2.1  
+open-meteo-weather new release 3.4.1  
+shelfmate new release 0.7.6  
+sip-phone new release 0.1.5  
+skoda-public-api new release 0.1.14  
+snapmaker-u1 new release 0.0.19  
+sonos new release 4.9.2  
+sun2000 new release 2.8.2  
+sungrow-wifi-v31-local new release 0.6.3  
+tractive-gps new release 4.1.0  
+ts-presence new release 0.3.7  
+vis-2-widget-snapmaker-u1 new release 0.0.19  
+vis-metro new release 1.3.1  
+vis-snapmaker-u1 new release 0.0.21  
+vw-connect new release 0.10.4  
+wastemanager new release 0.21.10  
+winctrl new release 0.2.2  
+#### updates at stable repository 
+bee updated to 0.12.0  
+luxtronik2-controller updated to 2.6.1  
+samsung_tizen updated to 2.2.1  
+telegram updated to 6.6.2  
+vis-hqwidgets updated to 1.7.0  
+vis-jqui-mfd updated to 1.2.0  
 ## 2026-12-19
 #### updates at latest repository 
 admin new release 8.4.2  
