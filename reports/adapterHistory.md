@@ -1,5 +1,67 @@
 # Adapter publishing report
 
+## 2026-12-21
+#### updates at latest repository 
+acme new release 5.2.0  
+admin new release 8.4.3  
+airquality new release 0.2.1  
+autodarts new release 1.3.0  
+bee new release 0.13.0  
+ble-gateway new release 0.4.0  
+blink new release 0.2.3  
+bluesound new release 1.6.0  
+bshb new release 0.7.0  
+daswetter new release 4.6.3  
+device-monitoring new release 0.0.49  
+devices new release 4.4.9  
+ebus new release 4.0.6  
+electrolux-aeg new release 1.1.0  
+enpal new release 0.5.1  
+evcc-battery-control new release 0.12.2  
+eventlist new release 3.2.1  
+fb-checkpresence new release 1.6.0  
+foxesscloud new release 0.8.1  
+freekiosk new release 1.0.1  
+fritzdect new release 2.6.4  
+go-e-charger new release 1.13.1  
+janitza-gridvis new release 3.7.10  
+javascript new release 10.8.0  
+leapmotor new release 0.9.2  
+navimow new release 1.3.0  
+nissan new release 0.1.21  
+pi-agent new release 0.15.5  
+rct new release 1.3.2  
+recorder new release 0.3.6  
+sbfspot new release 5.0.11  
+sensebox new release 1.0.1  
+snapmaker-u1 new release 0.0.20  
+spotify-premium new release 3.4.1  
+tahoma new release 0.13.1  
+tibberlink new release 7.5.3  
+vis new release 1.6.2  
+vis-2 new release 2.20.20  
+vis-2-widget-snapmaker-u1 new release 0.0.20  
+vis-snapmaker-u1 new release 0.0.22  
+volvo new release 4.0.2  
+waip-web new release 1.0.2  
+#### updates at stable repository 
+absolutehumidity updated to 0.1.11  
+airplay-receiver updated to 0.3.1  
+bmw updated to 5.1.0  
+cam-recorder updated to 0.9.1  
+cameras updated to 3.6.1  
+device-watcher updated to 2.15.19  
+electrolux-aeg updated to 1.0.1  
+eusec updated to 3.6.6  
+kostal-piko-ba updated to 7.0.9  
+laundrylens updated to 0.7.3  
+leapmotor updated to 0.9.1  
+navimow updated to 1.2.0  
+paperless-ngx updated to 1.0.5  
+renault updated to 1.1.1  
+tibberlink updated to 7.5.1  
+vis updated to 1.6.1  
+vis2-materialdesign updated to 2.0.0  
 ## 2026-12-20
 #### updates at latest repository 
 alarm new release 5.5.0  
