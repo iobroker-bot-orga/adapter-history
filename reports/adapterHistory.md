@@ -1,5 +1,43 @@
 # Adapter publishing report
 
+## 2026-12-22
+#### updates at latest repository 
+alexa2 new release 4.0.0  
+androidtv new release 0.4.1  
+arylic new release 0.1.6  
+aura new release 1.27.1  
+autodarts new release 1.3.1  
+ble-gateway new release 0.4.1  
+daswetter new release 4.6.4  
+discovery new release 5.10.1  
+ebus new release 4.0.7  
+ems-esp new release 7.1.1  
+evcc-battery-control new release 0.13.2  
+faikout new release 1.3.0  
+heatingcontrol new release 3.4.2  
+heiko new release 0.16.0  
+jablotron new release 0.1.13  
+matter new release 1.4.2  
+millheater new release 0.8.0  
+minmax new release 2.1.1  
+pi-agent new release 0.15.6  
+pvoutputorg new release 2.1.0  
+qhome-ess-hyb-g2 new release 0.6.1  
+teslafi new release 3.1.2  
+tuya new release 4.0.0  
+vis-2-widget-snapmaker-u1 new release 0.0.21  
+vis-snapmaker-u1 new release 0.0.23  
+#### updates at stable repository 
+alexa2 updated to 3.29.0  
+energypriceforecast updated to 0.2.0  
+fingerprint updated to 0.8.7  
+fyta updated to 0.3.0  
+harvia-fenix updated to 1.3.0  
+life360ng updated to 1.14.0  
+movieswipe updated to 1.14.0  
+satellite-display updated to 0.5.1  
+webradio updated to 0.0.10  
+whatsapp-cmb updated to 1.2.2  
 ## 2026-12-21
 #### updates at latest repository 
 acme new release 5.2.0  
