@@ -1,5 +1,56 @@
 # Adapter publishing report
 
+## 2026-12-23
+#### updates at latest repository 
+amtronwallbox new release 1.0.4  
+anomaly-detection new release 0.6.0  
+aura new release 1.27.4  
+bambulab new release 0.6.2  
+bluetti new release 1.1.1  
+faikout new release 1.3.1  
+fullcalendar new release 3.7.1  
+fullybrowser new release 3.1.6  
+gira-iot new release 0.7.1  
+hannah new release 1.11.0  
+home3d new release 0.20.0  
+influxdb new release 5.6.1  
+iot new release 7.2.3  
+ipp new release 0.5.0  
+jarvis new release 4.0.1  
+logparser new release 3.0.0  
+mcp new release 1.11.2  
+mg-saic new release 0.7.0  
+nspanel-lovelace-ui new release 2.12.0  
+openweathermap new release 2.3.1  
+pi-agent new release 0.16.0  
+proxmox new release 3.1.0  
+schulportal-hessen new release 0.3.0  
+semp new release 2.2.3  
+sip-phone new release 0.1.8  
+smartcontrol new release 2.2.6  
+sourceanalytix new release 1.0.0  
+vis-2 new release 2.20.21  
+vis-2-widgets-collection new release 3.6.3  
+vis-2-widgets-weather-and-heating new release 1.6.1  
+webuntis2 new release 0.5.0  
+wled new release 0.12.1  
+xsense new release 0.6.13  
+zigbee2mqtt new release 3.2.15  
+zwavews new release 1.2.1  
+#### updates at stable repository 
+doorbird updated to 3.2.0  
+dune-hd-remote updated to 1.3.0  
+easee updated to 4.2.1  
+eebus-go updated to 1.5.3  
+hass updated to 2.4.0  
+hm-rpc updated to 4.3.3  
+jellyfin updated to 0.4.0  
+luxtronik2-controller updated to 2.7.3  
+max updated to 0.3.0  
+nspanel-lovelace-ui updated to 2.11.0  
+pi-agent updated to 0.14.1  
+puppeteer updated to 1.2.0  
+vis-2-widgets-gauges updated to 3.0.3  
 ## 2026-12-22
 #### updates at latest repository 
 alexa2 new release 4.0.0  
