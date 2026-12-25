@@ -1,5 +1,44 @@
 # Adapter publishing report
 
+## 2026-12-24
+#### updates at latest repository 
+acme new release 5.3.1  
+androidtv new release 0.5.0  
+assistant new release 1.22.0  
+blackmagic-atem new release 0.3.0  
+bluetti new release 1.1.2  
+blustream-mfp new release 0.5.7  
+denon new release 2.0.7  
+emby new release 3.4.0  
+eufy-next new release 0.10.0  
+evcc-battery-control new release 0.14.0  
+fairland new release 0.2.18  
+gira-iot new release 0.8.0  
+ham new release 6.0.1  
+ham-wemo new release 4.0.0  
+heizoel24-mex new release 1.10.2  
+jellyfin new release 0.5.0  
+meteonomiqs new release 0.3.0  
+mg-saic new release 0.8.0  
+miele-local new release 0.7.6  
+music-assistant new release 0.3.2  
+netatmo new release 5.1.0  
+ortsnetz-auslastung new release 0.4.1  
+parcel new release 0.3.4  
+pollenflug new release 2.1.0  
+sainlogic new release 2.2.0  
+sip-phone new release 0.1.9  
+sky-remote new release 1.0.8  
+smartvis new release 0.20.3  
+synology new release 4.3.0  
+tedee new release 1.0.7  
+vis-2-widgets-inventwo new release 3.5.0  
+webradio new release 0.0.11  
+zendure-solarflow new release 7.0.0  
+zigbee2mqtt new release 4.0.0  
+#### updates at stable repository 
+powerfox2 updated to 0.0.16  
+zendure-solarflow updated to 6.5.0  
 ## 2026-12-23
 #### updates at latest repository 
 amtronwallbox new release 1.0.4  
