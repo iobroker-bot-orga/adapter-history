@@ -1,5 +1,33 @@
 # Adapter publishing report
 
+## 2026-12-25
+#### updates at latest repository 
+backitup new release 5.0.5  
+blink new release 0.2.4  
+dirigera new release 0.2.0  
+habpanel new release 1.0.1  
+heizoel24-mex new release 1.10.4  
+home3d new release 0.22.0  
+hs100 new release 3.2.0  
+mcp new release 1.11.3  
+mihome-vacuum new release 6.5.0  
+pollenflug new release 2.1.1  
+senec new release 2.16.10  
+shuttercontrol new release 3.0.3  
+smartcontrol new release 2.2.7  
+snapmaker-u1 new release 0.0.21  
+solaredge new release 2.1.0  
+sourceanalytix new release 1.0.1  
+vis-2-widget-snapmaker-u1 new release 0.0.22  
+vis-2-widgets-icontwo new release 2.4.0  
+vis-2-widgets-weather-and-heating new release 1.7.0  
+vis-snapmaker-u1 new release 0.0.24  
+voice new release 0.3.0  
+winctrl new release 0.2.4  
+zigbee new release 3.6.4  
+zigbee2mqtt new release 4.0.1  
+zwavews new release 2.0.0  
+#### updates at stable repository 
 ## 2026-12-24
 #### updates at latest repository 
 acme new release 5.3.1  
