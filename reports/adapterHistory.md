@@ -1,5 +1,50 @@
 # Adapter publishing report
 
+## 2026-12-26
+#### updates at latest repository 
+admin new release 8.4.4  
+alexa-shoppinglist new release 1.1.6  
+alexa-timer-vis new release 3.0.4  
+androidtv new release 0.5.1  
+assistant new release 1.23.0  
+ble-gateway new release 0.5.0  
+denon new release 2.1.1  
+dirigera new release 0.3.0  
+discovergy new release 0.9.0  
+espresense new release 2.0.0  
+heizoel24-mex new release 1.10.5  
+hm-rpc new release 4.3.4  
+home3d new release 0.27.0  
+ical new release 1.25.1  
+melcloud new release 4.1.0  
+midas-aquatemp new release 1.3.6  
+mitsubishi-local-control new release 3.0.0  
+omoda new release 0.7.0  
+opendtu new release 4.2.0  
+pi-agent new release 0.16.3  
+pollenflug new release 2.2.0  
+recorder new release 0.4.1  
+rpi2 new release 5.1.0  
+sayit new release 5.10.2  
+seplos-v3-sniffer new release 1.0.1  
+siku new release 0.2.5  
+sip-phone new release 0.2.2  
+sql new release 4.10.0  
+telegram-menu new release 4.2.4  
+tesla-motors new release 3.3.0  
+unifi-protect new release 2.1.1  
+vis-2-widgets-icontwo new release 2.5.0  
+winctrl new release 0.2.5  
+zwavews new release 2.0.1  
+#### updates at stable repository 
+alpha-ess updated to 4.4.0  
+denon updated to 2.0.6  
+history updated to 5.5.0  
+knx updated to 2.0.50  
+luxtronik2-controller updated to 2.8.0  
+nextcloud-monitoring updated to 3.0.2  
+suru-watermonitor updated to 0.1.2  
+tedee updated to 1.0.6  
 ## 2026-12-25
 #### updates at latest repository 
 backitup new release 5.0.5  
