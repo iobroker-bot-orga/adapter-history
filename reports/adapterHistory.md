@@ -1,5 +1,38 @@
 # Adapter publishing report
 
+## 2026-12-27
+#### updates at latest repository 
+admin new release 8.5.0  
+arylic new release 0.1.7  
+assistant new release 1.24.0  
+aura new release 1.28.1  
+bmw new release 5.1.1  
+cam-recorder new release 0.9.2  
+devices new release 4.5.0  
+dirigera new release 0.4.0  
+electrolux-aeg new release 1.2.0  
+espresense new release 2.1.0  
+evcc-battery-control new release 0.14.1  
+faikout new release 1.4.0  
+frigate new release 3.8.0  
+hm-rega new release 6.3.0  
+home3d new release 0.28.0  
+liebherr new release 0.1.1  
+luxtronik2-controller new release 2.10.0  
+maro new release 0.6.0  
+mcp new release 1.11.4  
+miele-local new release 0.7.7  
+ortsnetz-auslastung new release 0.4.2  
+pi-agent new release 0.16.6  
+shoppingroute new release 0.6.5  
+sip-phone new release 0.2.3  
+sonoff new release 5.5.3  
+unifi-protect new release 2.3.0  
+vis-2-widgets-icontwo new release 2.6.0  
+vis2-materialdesign new release 2.2.0  
+web new release 10.1.0  
+wolf-smartset new release 3.0.0  
+#### updates at stable repository 
 ## 2026-12-26
 #### updates at latest repository 
 admin new release 8.4.4  
