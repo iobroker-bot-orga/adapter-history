@@ -1,5 +1,62 @@
 # Adapter publishing report
 
+## 2026-12-29
+#### updates at latest repository 
+admin new release 8.5.2  
+aura new release 1.28.4  
+ble-gateway new release 0.5.2  
+blink new release 0.2.5  
+cloud new release 7.2.0  
+dirigera new release 0.5.0  
+ecosense new release 0.1.3  
+espresense new release 2.2.0  
+eufy-next new release 0.11.0  
+google-sharedlocations2 new release 0.6.0  
+grohe-smarthome new release 0.11.0  
+ham new release 6.0.2  
+home3d new release 0.30.0  
+hydrawise new release 2.0.3  
+javascript new release 10.9.1  
+js-controller new release 8.0.4  
+luxtronik2-controller new release 2.10.5  
+maro new release 0.6.1  
+movieswipe new release 1.14.2  
+n8n new release 0.4.0  
+nuki-extended new release 3.0.0  
+onvif new release 2.1.2  
+philips-hue new release 0.2.3  
+pi-agent new release 0.16.7  
+qhome-ess-hyb-g2 new release 0.6.3  
+recorder new release 0.4.2  
+rest-api new release 4.3.0  
+sainlogic new release 2.3.0  
+satellite-display new release 0.5.2  
+schlueter-thermostat new release 0.13.0  
+smartm new release 0.0.6  
+smartvis new release 0.22.0  
+snapmaker-u1 new release 0.0.22  
+socketio new release 9.3.0  
+sofarcloud new release 3.4.4  
+solectrus-influxdb new release 2.6.0  
+sonoff new release 5.5.4  
+unifi-network new release 1.7.1  
+vis-2-widget-snapmaker-u1 new release 0.0.23  
+vis-2-widgets-inventwo new release 3.6.0  
+vis-snapmaker-u1 new release 0.0.25  
+voice new release 0.4.0  
+weather-warnings new release 1.0.1  
+web new release 10.1.1  
+ws new release 5.2.0  
+#### updates at stable repository 
+conexa updated to 0.1.12  
+grohe-smarthome updated to 0.10.1  
+heizoel24-mex updated to 1.10.5  
+kanban updated to 0.4.1  
+schlueter-thermostat updated to 0.12.1  
+snapmaker updated to 0.6.0  
+solectrus-influxdb updated to 2.5.0  
+unifi-network updated to 1.7.0  
+volvo updated to 4.0.2  
 ## 2026-12-27
 #### updates at latest repository 
 admin new release 8.5.0  
