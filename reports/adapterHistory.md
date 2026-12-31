@@ -1,5 +1,46 @@
 # Adapter publishing report
 
+## 2026-12-30
+#### updates at latest repository 
+admin new release 8.5.4  
+airplay-receiver new release 0.3.2  
+bambulab new release 0.6.4  
+bluetti-ble new release 0.2.4  
+bosch-buderus-wp new release 0.3.4  
+bring new release 1.9.4  
+chargemaster new release 0.16.3  
+eseecloud-local new release 0.2.5  
+espresense new release 2.3.0  
+eufy-next new release 0.13.0  
+frigate new release 3.9.0  
+fujitsu-airstage new release 0.2.6  
+home3d new release 0.32.1  
+idm-modbus new release 0.2.6  
+javascript new release 10.11.1  
+logsearch new release 1.1.0  
+millheater new release 0.9.2  
+modbus new release 9.11.1  
+nintendo-switch-parental new release 0.1.9  
+ocpp new release 1.2.0  
+open-meteo-weather new release 3.4.2  
+philips-air new release 2.7.0  
+public-transport new release 1.6.1  
+radar2 new release 3.0.2  
+smart-text2command new release 0.0.19  
+sprinklecontrol new release 1.1.0  
+sungrow-local new release 0.7.3  
+synology new release 4.3.1  
+vis new release 1.6.3  
+vis-2-widgets-inventwo new release 3.7.0  
+wastemanager new release 0.21.11  
+#### updates at stable repository 
+chromecast updated to 4.3.1  
+logsearch updated to 1.0.3  
+nissan updated to 0.1.21  
+prometheus updated to 1.0.2  
+sip-phone updated to 0.1.5  
+vacuula updated to 0.1.0  
+vis-2-widgets-icontwo updated to 2.6.0  
 ## 2026-12-29
 #### updates at latest repository 
 admin new release 8.5.3  
