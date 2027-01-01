@@ -1,5 +1,39 @@
 # Adapter publishing report
 
+## 2026-12-31
+#### updates at latest repository 
+blink new release 0.2.6  
+bmw new release 5.1.2  
+dl-manager new release 0.6.0  
+e3oncan new release 1.5.2  
+eufy-next new release 0.14.0  
+faikout-ac new release 1.0.0  
+go-e-charger new release 1.14.0  
+goodwe-pv new release 1.2.0  
+google-sharedlocations2 new release 0.7.0  
+grohe-smarthome new release 0.11.1  
+heatingcontrol new release 3.4.3  
+hm-rpc new release 4.3.5  
+home3d new release 1.0.0  
+iot new release 7.2.4  
+javascript new release 10.12.0  
+js-controller new release 8.0.5  
+lovelace new release 7.7.0  
+luxtronik2-controller new release 2.10.6  
+radar2 new release 3.0.3  
+rpi2 new release 5.2.0  
+sainlogic new release 2.4.0  
+scenes new release 5.6.3  
+schlueter-thermostat new release 0.13.1  
+sip-phone new release 0.2.4  
+teslafi new release 3.1.3  
+webcal new release 1.7.0  
+#### updates at stable repository 
+anycubic-cloud updated to 0.4.2  
+go-e-charger updated to 1.13.1  
+mhi-wfrac updated to 2.4.1  
+mytime updated to 3.0.6  
+scenes updated to 5.6.2  
 ## 2026-12-30
 #### updates at latest repository 
 admin new release 8.5.4  
