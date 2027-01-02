@@ -1,5 +1,44 @@
 # Adapter publishing report
 
+## 2027-01-01
+#### updates at latest repository 
+aura new release 2.0.1  
+autodarts new release 1.3.3  
+backitup new release 5.0.6  
+bambulab new release 0.6.5  
+bsblan new release 1.1.0  
+dirigera new release 0.7.0  
+discovery new release 5.10.2  
+energypriceforecast new release 0.4.0  
+eufy-next new release 0.18.0  
+evcc-battery-control new release 0.14.2  
+feiertage new release 1.6.0  
+goodwe new release 1.5.1  
+home3d new release 1.0.1  
+jarvis new release 4.0.2  
+kostal-piko-ba new release 7.0.10  
+lovelace new release 8.0.0  
+luxtronik2-controller new release 2.10.7  
+miele-local new release 0.9.0  
+ortsnetz-auslastung new release 0.5.0  
+philips-hue new release 0.2.4  
+public-transport new release 1.7.0  
+qhome-ess-hyb-g2 new release 0.6.4  
+schlueter-thermostat new release 0.14.0  
+sdui new release 0.6.32  
+senec new release 2.16.11  
+shoppingroute new release 0.6.6  
+sip-phone new release 0.3.0  
+smartvis new release 0.25.0  
+sourceanalytix new release 1.0.3  
+tibberlink new release 7.5.4  
+toshiba-ac new release 0.2.5  
+utility-monitor new release 1.8.0  
+valloxmv new release 1.6.2  
+vis-2-widgets-icontwo new release 2.6.1  
+#### updates at stable repository 
+home3d updated to 1.0.0  
+luxtronik2-controller updated to 2.9.4  
 ## 2026-12-31
 #### updates at latest repository 
 blink new release 0.2.6  
